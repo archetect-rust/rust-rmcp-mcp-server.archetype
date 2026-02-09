@@ -1,0 +1,29 @@
+[package]
+name = "{{ project_name }}_core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description.workspace = true
+repository.workspace = true
+
+[dependencies]
+rmcp.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+schemars.workspace = true
+figment.workspace = true
+toml.workspace = true
+dirs.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+{% if has_configure_tui %}
+ratatui.workspace = true
+crossterm.workspace = true
+{% endif %}
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util", "macros"] }

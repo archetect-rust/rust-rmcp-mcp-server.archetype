@@ -1,0 +1,39 @@
+# {{ project-title }} Configuration
+# Copy to config.toml and customize as needed.
+
+[server]
+# Server name reported in MCP handshake
+# name = "{{ project-name }}"
+
+# Server version (defaults to Cargo.toml version)
+# version = "0.1.0"
+
+# Description shown to LLM clients
+# instructions = "{{ server-description }}"
+
+[settings]
+# Maximum results from list operations
+# max_results = 100
+
+# Timeout for tool execution (supports: 30s, 5m, 1h)
+# timeout = "30s"
+
+# Enable experimental features
+# experimental = false
+
+[connections]
+# External API endpoint (if applicable)
+# api_endpoint = "https://api.example.com/v1"
+
+# API token (prefer environment variable: {{ PROJECT_NAME }}_CONNECTIONS_API_TOKEN)
+# api_token = "..."
+
+[logging]
+# Log level: trace, debug, info, warn, error
+# level = "info"
+
+# Log format: auto, pretty, compact, json
+# format = "auto"
+
+# Include target module in log output
+# show_target = false

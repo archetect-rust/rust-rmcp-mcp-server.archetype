@@ -1,0 +1,12 @@
+---
+description: "Rust MCP Server using rmcp"
+authors: ["Jimmie Fulton <jimmie.fulton@gmail.com>"]
+languages: ["Rust"]
+frameworks: ["rmcp", "tokio", "clap", "tracing"]
+tags: ["mcp", "ai", "model-context-protocol", "claude", "llm"]
+
+requires:
+  archetect: "2.0.3"
+
+components:
+  gitignore: git@github.com:archetect-common/dot-gitignore.archetype.git#v1
